@@ -25849,6 +25849,7 @@ qwant.de
 qwant.fr
 qwant.it
 qwapi.com
+qwen.com
 qx.net
 qxbbs.org
 qysg.cc
