@@ -1129,10 +1129,13 @@ adpornu.xyz
 adrc-e.ac.uk
 adrn.ac.uk
 ads-api.duolingo.com
+ads-api.tiktok.com
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads.ac.uk
 ads.sber.ru
+ads.tiktok.com
 ads.viqeo.tv
 ads.yahoo.com
 ads.yandex
@@ -2077,6 +2080,7 @@ analscreen.com
 analtime.org
 analvids.com
 analytics-alv.google.com
+analytics-sg.tiktok.com
 analytics.cloud.unity3d.com
 analytics.facebook.com
 analytics.tiktok.com
@@ -2675,6 +2679,7 @@ applexpo.net
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -16446,7 +16451,6 @@ imtoken.fans
 imzog.com
 in-bank.ru
 in-disguise.com
-in.applicationinsights.azure.com
 in.com
 in99.org
 inaporn.com
@@ -16647,6 +16651,7 @@ instituteofwar.org
 institutionofelectronics.ac.uk
 instructables.com
 insuyo.xyz
+int-azure-api.net
 intagram.com
 intagrm.com
 intarch.ac.uk
@@ -21847,6 +21852,7 @@ namsisi.com
 namss.ac.uk
 namu.wiki
 nan-net.com
+nano.org
 nanocmos.ac.uk
 nanonamad.com
 nanopool.org
@@ -26447,6 +26453,7 @@ regionalvisions.ac.uk
 regiongold.com
 registerhulu.com
 registeridm.com
+regprivate.ru
 reid-kerr.ac.uk
 reidkerr.ac.uk
 reigate.ac.uk
@@ -32246,6 +32253,7 @@ utcnist2.colorado.edu
 utcnist3.colorado.edu
 utcreading.ac.uk
 utdstc.com
+utopia.cool
 utopianpal.com
 uu-gg.com
 uug22.com
@@ -33064,6 +33072,7 @@ vmwservices.com
 vmwxw.com
 vn.hao123.com
 vnanchoi.ca
+vneshtbank.ru
 vnet.link
 vnware.net
 voa.gov
@@ -34056,6 +34065,7 @@ wimpmusic.com
 winchester.ac.uk
 wincoll.ac.uk
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
